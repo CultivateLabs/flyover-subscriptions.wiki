@@ -2,7 +2,7 @@ Welcome to the flyover-subscriptions wiki!
 
 
 ## Stripe Events
-flyover_subscriptions includes the stripe_events gem to handle webhooks. The engine mounts stripe_events at `/stripe/events`, so if you set your webhooks to post to that URL (relative to where you mounted flyover_subscriptions), you can then subscribe to those webhooks in your initializer:
+flyover_subscriptions includes the [stripe_events](https://github.com/integrallis/stripe_event) gem to handle webhooks. The engine mounts stripe_events at `/stripe/events`, so if you set your webhooks to post to that URL (relative to where you mounted flyover_subscriptions), you can then subscribe to those webhooks in your initializer:
 
 ### Initializer
 
