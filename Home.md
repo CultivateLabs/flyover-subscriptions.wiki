@@ -7,6 +7,12 @@ flyover_subscriptions includes the [stripe_events](https://github.com/integralli
 ### Initializer
 
 ```
+FlyoverSubscriptions.configure do |config|
+  config.current_subscriber_method = "current_user"
+  config.notifications_from_email = "subscriptions@hooraylearning.com"
+  config.notifications_admin_email = "subscriptions@hooraylearning.com"
+end
+
 Stripe.api_key = ENV['STRIPE_SECRET']
 StripeEvent.configure do |events|
   events.subscribe 'invoice.payment_failed' do |event|
